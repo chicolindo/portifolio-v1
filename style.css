@@ -1,0 +1,357 @@
+/* ===== Reset básico ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #0d0d0d; /* fundo preto */
+  color: #e0e0e0; /* texto claro */
+  transition: all 0.3s ease;
+}
+
+/* ===== Cabeçalho ===== */
+header {
+  background: linear-gradient(135deg, #0d0d0d, #0a1a33);
+  color: #e0e0e0;
+  padding: 15px 30px;
+  border-bottom: 2px solid #1e3a5f;
+}
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+header a {
+  color: #87b7ff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+header a:hover {
+  color: #4da6ff;
+}
+
+/* ===== Hero ===== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0a0f1f, #102a4d);
+  color: #e0e0e0;
+  border-radius: 0 0 30px 30px;
+}
+.hero .btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #0a1a33;
+  color: #4da6ff;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+.hero .btn:hover {
+  background: #1e3a5f;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ===== Seções ===== */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+  background: #0f172a;
+  border-radius: 20px;
+  margin-top: 30px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.4);
+}
+h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #4da6ff;
+}
+
+/* ===== Projetos ===== */
+.grid-projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #1a2238;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.5);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 18px rgba(0,0,0,0.6);
+}
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #87b7ff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+.card a:hover {
+  color: #4da6ff;
+}
+
+/* ===== Título de Contato ===== */
+.contato-titulo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contato-titulo h2 {
+  display: inline-block;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #0f2027, #1a2a6c, #2575fc);
+  border-radius: 15px;
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  box-shadow: 0 4px 15px rgba(37,117,252,0.4);
+  transition: all 0.3s ease;
+}
+
+.contato-titulo h2:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(37,117,252,0.6);
+}
+
+/* ===== Redes sociais ===== */
+.redes {
+  margin-top: 20px;
+  text-align: center;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.redes .btn-social {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  background: linear-gradient(135deg, #1a2a6c, #2575fc);
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(37,117,252,0.3);
+}
+
+.redes .btn-social:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(37,117,252,0.6);
+}
+
+
+/* ===== Rodapé ===== */
+footer {
+  background: #0a0f1f;
+  color: #87b7ff;
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid #1e3a5f;
+}
+/* ===== Variáveis de tema ===== */
+:root {
+  --bg: #0d0d0d;
+  --bg-elev: #0f172a;
+  --card: #1a2238;
+  --txt: #e0e0e0;
+  --muted: #b7c4dd;
+  --brand: #4da6ff;
+  --brand-2: #1e3a5f;
+  --brand-3: #102a4d;
+  --border: #1e3a5f;
+}
+
+.theme-light {
+  --bg: #f6f8ff;
+  --bg-elev: #ffffff;
+  --card: #f1f5ff;
+  --txt: #18222f;
+  --muted: #4b5563;
+  --brand: #2563eb;
+  --brand-2: #1d4ed8;
+  --brand-3: #0ea5e9;
+  --border: #c7d2fe;
+}
+
+/* aplica as variáveis no body */
+body {
+  background: var(--bg);
+  color: var(--txt);
+}
+
+/* atualiza áreas principais com as variáveis (modo escuro/claro) */
+header {
+  background: linear-gradient(135deg, var(--bg), var(--brand-2));
+  color: var(--txt);
+  border-bottom: 2px solid var(--border);
+}
+header a { color: var(--brand); }
+header a:hover { color: var(--brand-3); }
+
+.hero {
+  background: linear-gradient(135deg, #0a0f1f, var(--brand-3));
+  color: var(--txt);
+}
+
+section {
+  background: var(--bg-elev);
+  box-shadow: 0 4px 12px rgba(0,0,0,.35);
+}
+
+.card {
+  background: var(--card);
+  box-shadow: 0 2px 8px rgba(0,0,0,.45);
+}
+.card a { color: var(--brand); }
+.card a:hover { color: var(--brand-3); }
+
+form input, form textarea, form button {
+  background: #0a0f1f;
+  color: var(--txt);
+  border: 1px solid var(--border);
+}
+form input:focus, form textarea:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 8px color-mix(in oklab, var(--brand) 40%, transparent);
+}
+form button {
+  background: var(--brand-2);
+}
+form button:hover {
+  background: var(--brand);
+}
+
+.redes a {
+  background: var(--brand-2);
+}
+.redes a:hover {
+  background: var(--brand);
+}
+
+/* ===== Botões de redes: meio retângulos e médios ===== */
+.redes {
+  gap: 16px;
+}
+.redes a {
+  padding: 12px 22px;
+  border-radius: 12px; /* meio retangular */
+  font-weight: 600;
+  letter-spacing: .2px;
+  border: 1px solid color-mix(in oklab, var(--brand-2) 60%, #0000);
+  transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,.35);
+}
+.redes a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.45);
+}
+
+/* ===== Acessibilidade: foco visível ===== */
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+
+/* ===== Transições globais suaves ===== */
+* {
+  transition: background-color .35s ease, color .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+
+/* ===== Scroll suave (desativado em reduce-motion) ===== */
+html { scroll-behavior: smooth; }
+
+/* ===== Animações de entrada ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity .6s ease, transform .6s ease;
+}
+
+/* ===== Hero: movimento sutil no fundo ===== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  will-change: background-position, transform;
+}
+
+/* ===== Painel flutuante de controles (criamos via JS) ===== */
+#ux-panel {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  gap: 10px;
+  z-index: 9999;
+}
+.ux-btn {
+  background: var(--card);
+  color: var(--txt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0,0,0,.35);
+  transition: transform .2s ease, background-color .3s ease, box-shadow .3s ease, color .3s ease;
+}
+.ux-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0,0,0,.45);
+}
+.ux-btn[aria-pressed="true"] {
+  background: var(--brand-2);
+  color: #fff;
+}
+
+/* ===== Reduce motion: desliga transições pesadas ===== */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+body.reduce-motion {
+  /* também permite desligar via botão */
+}
+body.reduce-motion * {
+  transition: none !important;
+  animation: none !important;
+}
+
+/* ===== Micro polimento ===== */
+.card:hover { transform: translateY(-6px); }
+.hero .btn { border: 1px solid color-mix(in oklab, var(--brand) 35%, transparent); }
+.hero .btn:hover { transform: scale(1.05); }
+
+/* ===== Rodapé ===== */
+footer {
+  background: #0a0f1f;
+  color: var(--brand);
+  border-top: 2px solid var(--border);
+}
